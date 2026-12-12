@@ -523,24 +523,23 @@ uv run python main.py --query "Compare embedded DuckDB (VSS + FTS) vs PostgreSQL
 ```
 *(This asynchronously queries 5 free models concurrently, calculates the numerical Consensus Score, generates a Mermaid.js diagram, and exports a formatted note directly to your local vault folder!)*
 
-## Useful links
+---
 
-### Topping up LLM providers and seeing current balance:
-As we use several frontier LLM providers at once, it is handy to have all account balances listed here:
+## 🔗 Useful Links
 
-https://console.x.ai/ for Grok / Xai
+### 💳 Topping Up LLM Providers & Checking Balances
+Since AI Consilium queries multiple frontier LLM providers concurrently, here are direct links to manage your API keys and billing balances:
 
-https://platform.claude.com/spending/billing for Claude / Anthropic
+| Provider | Model(s) | Billing & Console Link |
+| :--- | :--- | :--- |
+| **xAI** | `grok-4.5` | [xAI Console](https://console.x.ai/) |
+| **Anthropic** | `claude-sonnet-5` | [Anthropic Spending & Billing](https://platform.claude.com/spending/billing) |
+| **Google** | `gemini-2.5-flash` | [Google AI Studio Billing](https://aistudio.google.com/billing) |
+| **OpenAI** | `o3-mini` | [OpenAI Billing Overview](https://platform.openai.com/settings/organization/billing/overview) |
+| **Perplexity** | `sonar` (Live Web Search) | [Perplexity Project Console](https://console.perplexity.ai/project) |
+| **OpenRouter** | `deepseek-r1` & Free Tier | [OpenRouter Keys & Billing](https://openrouter.ai/workspaces/default/keys) |
 
-https://aistudio.google.com/billing for Gemini / Google
-
-https://platform.openai.com/settings/organization/billing/overview o3-mini / Openai
-
-https://console.perplexity.ai/project  sonar / perplexity (Live Web-Grounded Search Signal)
-
-https://openrouter.ai/workspaces/default/keys for all Openrouters keys and billing
-
-### Jules replacement:
-
-You'll have access to Jules as read-only until the end of the year. Jules will wind down on December 31, 2026.
+### 🤖 Jules Notice
+> [!NOTE]
+> Google Jules will wind down on **December 31, 2026** (read-only access remains available until the end of the year).
 
