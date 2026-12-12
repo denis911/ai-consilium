@@ -16,14 +16,22 @@ from council.schemas import (
     ConsiliumFinalArtifact,
 )
 
+from council.providers import (
+    MODEL_GEMINI,
+    MODEL_O3,
+    MODEL_CLAUDE,
+    MODEL_XAI,
+    OPENROUTER_FREE_MODELS,
+)
+
 logger = logging.getLogger(__name__)
 
 JUDGE_FALLBACK_CHAIN = [
-    "gemini/gemini-2.5-flash",
-    "o3-mini",
-    "anthropic/claude-sonnet-5",
-    "xai/grok-4.5",
-    "openrouter/google/gemma-3-27b-it:free",
+    MODEL_GEMINI,
+    MODEL_O3,
+    MODEL_CLAUDE,
+    MODEL_XAI,
+    OPENROUTER_FREE_MODELS[0],
 ]
 
 
@@ -104,7 +112,7 @@ litellm.set_verbose = False
 class LLMJudgeSynthesizer:
     """Synthesizer module using a lead LLM to evaluate multi-model consensus and contradictions."""
 
-    def __init__(self, default_lead_model: str = "gemini/gemini-2.5-flash", timeout: float = 30.0):
+    def __init__(self, default_lead_model: str = MODEL_GEMINI, timeout: float = 30.0):
         self.default_lead_model = default_lead_model
         self.timeout = timeout
         litellm.suppress_debug_info = True

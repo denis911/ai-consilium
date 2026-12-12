@@ -27,5 +27,5 @@ def test_effective_models_filters_by_present_keys(monkeypatch):
 
 def test_judge_fallback_chain_defined():
     assert len(JUDGE_FALLBACK_CHAIN) >= 3
-    assert "gemini/gemini-2.5-flash" in JUDGE_FALLBACK_CHAIN
+    assert "gemini/gemini-4-hydrogen" in JUDGE_FALLBACK_CHAIN
     assert "o3-mini" in JUDGE_FALLBACK_CHAIN

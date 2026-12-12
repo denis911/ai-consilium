@@ -18,11 +18,11 @@ logger = logging.getLogger(__name__)
 
 # Model Slug Constants
 MODEL_O3 = "o3-mini"
-MODEL_CLAUDE = "anthropic/claude-sonnet-5"
-MODEL_GEMINI = "gemini/gemini-2.5-flash"
+MODEL_CLAUDE = "anthropic/claude-sonnet-5.5"
+MODEL_GEMINI = "gemini/gemini-4-hydrogen"
 MODEL_PERPLEXITY = "perplexity/sonar"
 MODEL_XAI = "xai/grok-4.5"
-MODEL_DEEPSEEK = "openrouter/deepseek/deepseek-r1"
+MODEL_DEEPSEEK = "openrouter/deepseek/deepseek-v4.1-flash"
 OPENROUTER_PREFIX = "openrouter/"
 
 # Standard frontier model identifiers for LiteLLM
@@ -35,13 +35,13 @@ DEFAULT_MODELS: List[str] = [
     MODEL_DEEPSEEK,
 ]
 
-# OpenRouter 100% free model tier fallback identifiers (Verified Active 2026 Free Tier)
+# OpenRouter 100% free model tier fallback identifiers (Verified Active :free Tier)
 OPENROUTER_FREE_MODELS: List[str] = [
-    "openrouter/inclusionai/ling-3.0-flash:free",
     "openrouter/google/gemma-4-26b-a4b-it:free",
-    "openrouter/nvidia/nemotron-3-nano-30b-a3b:free",
-    "openrouter/poolside/laguna-s-2.1:free",
-    "openrouter/cohere/north-mini-code:free",
+    "openrouter/google/gemma-4-31b-it:free",
+    "openrouter/nvidia/nemotron-3.5-lightning:free",
+    "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "openrouter/meta/muse-ember-1.1:free",
 ]
 
 PRIMARY_PROVIDER_KEYS: List[str] = [

@@ -308,11 +308,11 @@ To evaluate AI Consilium completely **free of charge ($0 API cost, zero credit c
 2. **Generate Key:** Navigate to [openrouter.ai/keys](https://openrouter.ai/keys), click **"Create Key"**, and copy your generated key (`sk-or-v1-...`).
 3. **Save to `.env`:** Add `OPENROUTER_API_KEY=sk-or-v1-your-key` into your local `.env` file.
 4. **Automatic Free-Tier Routing:** When only `OPENROUTER_API_KEY` is set (or when "⚡ OpenRouter $0 Free Model Tier" is toggled ON), AI Consilium automatically dispatches queries concurrently to 5 active free models:
-   - ⚡ `openrouter/inclusionai/ling-3.0-flash:free`
-   - 🧠 `openrouter/google/gemma-4-26b-a4b-it:free`
-   - 🌐 `openrouter/nvidia/nemotron-3-nano-30b-a3b:free`
-   - 💻 `openrouter/poolside/laguna-s-2.1:free`
-   - 🏊 `openrouter/cohere/north-mini-code:free`
+   - ⚡ `openrouter/google/gemma-4-26b-a4b-it:free`
+   - 🧠 `openrouter/google/gemma-4-31b-it:free`
+   - 🌐 `openrouter/nvidia/nemotron-3.5-lightning:free`
+   - 💻 `openrouter/nvidia/nemotron-3-ultra-550b-a55b:free`
+   - 🏊 `openrouter/meta/muse-ember-1.1:free`
 
 > [!NOTE]
 > **Zero External API Keys for RAG & Local DuckDB Storage:** The **DuckDB RAG Engine** (`council/rag.py`) and Telemetry Logger (`council/telemetry.py`) run 100% locally using an embedded DuckDB database file (`ai_consilium.duckdb`). DuckDB automatically creates the file on first run. Database files (`*.duckdb`, `*.duckdb.wal`) are blocked by `.gitignore` to guarantee your research history and vector indices remain 100% private on your machine.
@@ -405,7 +405,7 @@ AI Consilium provides two operational model modes designed for different stages 
 
 ### 1. ⚡ Zero-Cost Free Model Tier (`OPENROUTER_FREE_MODELS`)
 - **Ideal for:** Rapid development, dry-run testing, offline prototyping, and budget-zero experimentation.
-- **Provider:** 5 verified free models on OpenRouter (`:free`) including `inclusionai/ling-3.0-flash:free`, `google/gemma-4-26b-a4b-it:free`, `nvidia/nemotron-3-nano-30b-a3b:free`, `poolside/laguna-s-2.1:free`, and `cohere/north-mini-code:free`.
+- **Provider:** 5 verified free models on OpenRouter (`:free`) including `google/gemma-4-26b-a4b-it:free`, `google/gemma-4-31b-it:free`, `nvidia/nemotron-3.5-lightning:free`, `nvidia/nemotron-3-ultra-550b-a55b:free`, and `meta/muse-ember-1.1:free`.
 - **Economics:** $0.00 total API cost.
 - **Trade-off:** Free-tier endpoints may occasionally experience rate-limiting or provider queue delays during peak usage.
 
@@ -413,11 +413,11 @@ AI Consilium provides two operational model modes designed for different stages 
 - **Ideal for:** High-stakes architectural decisions, legal/tax compliance research, contract review, and production system design.
 - **Default Roster:**
   - `o3-mini` (OpenAI High-Speed Reasoning Model)
-  - `anthropic/claude-sonnet-5` (Anthropic Deep Reasoning Model)
-  - `gemini/gemini-2.5-flash` (Google 1M-Context Lead Judge)
+  - `anthropic/claude-sonnet-5.5` (Anthropic Deep Reasoning Model)
+  - `gemini/gemini-4-hydrogen` (Google 1M-Context Lead Judge)
   - `perplexity/sonar` (Live Web-Grounded Search Signal)
   - `xai/grok-4.5` (xAI Grok Reasoning Signal)
-  - `openrouter/deepseek/deepseek-r1` (DeepSeek Reasoning Perspective)
+  - `openrouter/deepseek/deepseek-v4.1-flash` (DeepSeek Reasoning Perspective)
 - **Economics:** Because queries are executed asynchronously in short single-turn bursts, a typical multi-model research query costs **less than $0.02 – $0.05 per run**.
 - **Recommendation:** Setting up pay-as-you-go API keys for OpenAI, Anthropic, Gemini, Perplexity, and xAI requires a tiny monthly spend (~$2–$5/month for heavy research), yielding maximum reasoning depth, zero rate limits, and professional-grade cross-validation.
 
@@ -533,11 +533,11 @@ Since AI Consilium queries multiple frontier LLM providers concurrently, here ar
 | Provider | Model(s) | Billing & Console Link |
 | :--- | :--- | :--- |
 | **xAI** | `grok-4.5` | [xAI Console](https://console.x.ai/) |
-| **Anthropic** | `claude-sonnet-5` | [Anthropic Spending & Billing](https://platform.claude.com/spending/billing) |
-| **Google** | `gemini-2.5-flash` | [Google AI Studio Billing](https://aistudio.google.com/billing) |
+| **Anthropic** | `claude-sonnet-5.5` | [Anthropic Spending & Billing](https://platform.claude.com/spending/billing) |
+| **Google** | `gemini-4-hydrogen` | [Google AI Studio Billing](https://aistudio.google.com/billing) |
 | **OpenAI** | `o3-mini` | [OpenAI Billing Overview](https://platform.openai.com/settings/organization/billing/overview) |
 | **Perplexity** | `sonar` (Live Web Search) | [Perplexity Project Console](https://console.perplexity.ai/project) |
-| **OpenRouter** | `deepseek-r1` & Free Tier | [OpenRouter Keys & Billing](https://openrouter.ai/workspaces/default/keys) |
+| **OpenRouter** | `deepseek-v4.1-flash` & Free Tier | [OpenRouter Keys & Billing](https://openrouter.ai/workspaces/default/keys) |
 
 ### 🤖 Jules Notice
 > [!NOTE]
