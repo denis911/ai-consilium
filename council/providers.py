@@ -17,7 +17,7 @@ warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
 logger = logging.getLogger(__name__)
 
 # Model Slug Constants
-MODEL_O3 = "o3-mini"
+MODEL_O3 = "gpt-6.3-astra"
 MODEL_CLAUDE = "anthropic/claude-sonnet-5.5"
 MODEL_GEMINI = "gemini/gemini-4-hydrogen"
 MODEL_PERPLEXITY = "perplexity/sonar"
