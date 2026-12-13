@@ -116,7 +116,7 @@ def test_get_effective_models_selection():
 
     # Primary key present returns filtered models matching available keys
     with patch.dict(os.environ, {"OPENROUTER_API_KEY": "sk-or-test", "OPENAI_API_KEY": "sk-proj-test"}, clear=True):
-        assert "gpt-6.3-astra" in engine.get_effective_models()
+        assert "gpt-6.2-sol" in engine.get_effective_models()
 
 
 @pytest.mark.asyncio

@@ -21,11 +21,11 @@ def test_effective_models_filters_by_present_keys(monkeypatch):
     # If only OPENAI_API_KEY is present
     monkeypatch.setenv("OPENAI_API_KEY", "sk-fake-openai")
     openai_models = engine.get_effective_models()
-    assert "gpt-6.3-astra" in openai_models
+    assert "gpt-6.2-sol" in openai_models
     assert "anthropic/claude-sonnet-5" not in openai_models
 
 
 def test_judge_fallback_chain_defined():
     assert len(JUDGE_FALLBACK_CHAIN) >= 3
     assert "gemini/gemini-4-hydrogen" in JUDGE_FALLBACK_CHAIN
-    assert "gpt-6.3-astra" in JUDGE_FALLBACK_CHAIN
+    assert "gpt-6.2-sol" in JUDGE_FALLBACK_CHAIN

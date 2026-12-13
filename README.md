@@ -412,7 +412,7 @@ AI Consilium provides two operational model modes designed for different stages 
 ### 2. 🏛️ Frontier Paid Model Tier (`DEFAULT_MODELS`)
 - **Ideal for:** High-stakes architectural decisions, legal/tax compliance research, contract review, and production system design.
 - **Default Roster:**
-  - `gpt-6.3-astra` (OpenAI High-Speed Reasoning Model)
+  - `gpt-6.2-sol` (OpenAI High-Speed Reasoning Model)
   - `anthropic/claude-sonnet-5.5` (Anthropic Deep Reasoning Model)
   - `gemini/gemini-4-hydrogen` (Google 1M-Context Lead Judge)
   - `perplexity/sonar` (Live Web-Grounded Search Signal)
@@ -535,7 +535,7 @@ Since AI Consilium queries multiple frontier LLM providers concurrently, here ar
 | **xAI** | `grok-4.5` | [xAI Console](https://console.x.ai/) |
 | **Anthropic** | `claude-sonnet-5.5` | [Anthropic Spending & Billing](https://platform.claude.com/spending/billing) |
 | **Google** | `gemini-4-hydrogen` | [Google AI Studio Billing](https://aistudio.google.com/billing) |
-| **OpenAI** | `gpt-6.3-astra` | [OpenAI Billing Overview](https://platform.openai.com/settings/organization/billing/overview) |
+| **OpenAI** | `gpt-6.2-sol` | [OpenAI Billing Overview](https://platform.openai.com/settings/organization/billing/overview) |
 | **Perplexity** | `sonar` (Live Web Search) | [Perplexity Project Console](https://console.perplexity.ai/project) |
 | **OpenRouter** | `deepseek-v4.1-flash` & Free Tier | [OpenRouter Keys & Billing](https://openrouter.ai/workspaces/default/keys) |
 
